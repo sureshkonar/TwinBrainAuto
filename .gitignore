@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+.pytest_cache/
+.streamlit/
+data/telemetry_latest.json
+data/anomalies_latest.json
